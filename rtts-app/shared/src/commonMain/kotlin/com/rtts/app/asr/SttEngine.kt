@@ -8,7 +8,7 @@ data class AudioSegment(val startSample: Int, val samples: FloatArray)
 /**
  * Speech-to-text engine contract: VAD segmentation + transcription of one segment.
  * Android's implementation ([com.rtts.app.asr.SherpaOnnxSttEngine], androidMain) wraps
- * sherpa-onnx. The iOS implementation is not written yet -- see README.md "iOS" section.
+ * sherpa-onnx. The iOS implementation is not written yet -- see README.es.md "iOS" section.
  */
 interface SttEngine {
     /** Feed a chunk of 16kHz mono audio; returns any transmissions VAD finished segmenting. */
